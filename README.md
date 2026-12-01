@@ -1,40 +1,44 @@
-<h1 align="center">Hi, I'm Ali Akbar</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Backend%20developer%20at%20c2o;Software%20Engineering%20student%20at%20NUST;Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20C%2B%2B;NASA%20Space%20Apps%202026%20participant&font=Fira%20Code&center=true&width=480&height=45&color=7aa2f7&vCenter=true&pause=1000&size=22" alt="Backend developer at c2o, Software Engineering student at NUST">
-</p>
+## Hi, I'm Ali Akbar
 
-<p align="center">
-  <a href="https://aliakbar.systems"><img src="https://img.shields.io/badge/Website-aliakbar.systems-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/ali-akbar-se"><img src="https://img.shields.io/badge/LinkedIn-ali--akbar--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ali.akbar.dev03@gmail.com"><img src="https://img.shields.io/badge/Email-ali.akbar.dev03-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+Backend developer from Islamabad, Pakistan. Third-year Software Engineering student at NUST.
 
-### About me
+**About me**
 
-- I build backend services in Go and Spring Boot on PostgreSQL, with Redis, NATS and Stripe
-- I like systems work: a C++ search engine, a Brainfuck to RISC-V compiler, a Rust event log
-- Took part in NASA Space Apps 2025 and 2026. The 2026 entry is [Wanderer](https://wanderer.stellar-trace.tech)
+- 💼 Backend Developer at c2o, working on dispatch and outsourcing systems
 
-### Tech I use
+- 🛠️ I write services in Go and Spring Boot on PostgreSQL, with Redis and NATS
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,java,spring,cpp,c,rust,py,ts,react,postgres,redis,docker,linux,git&perline=14" alt="Go, Java, Spring, C++, C, Rust, Python, TypeScript, React, PostgreSQL, Redis, Docker, Linux, Git">
-</p>
+- 🔭 I like systems work: a C++ search engine, a Brainfuck to RISC-V compiler, a Rust event log
 
-### Featured projects
+- 🚀 NASA Space Apps 2025 and 2026. The 2026 entry is [Wanderer](https://wanderer.stellar-trace.tech)
 
-<p>
-  <a href="https://github.com/fromearth03/wanderer"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=wanderer&theme=tokyonight&hide_border=true" alt="Wanderer"></a>
-  <a href="https://github.com/fromearth03/StellarTrace"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=StellarTrace&theme=tokyonight&hide_border=true" alt="StellarTrace"></a>
-  <a href="https://github.com/fromearth03/RideFlow"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=RideFlow&theme=tokyonight&hide_border=true" alt="RideFlow"></a>
-  <a href="https://github.com/fromearth03/Brain-F-Interpreter-and-RISC-V-Compiler"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=Brain-F-Interpreter-and-RISC-V-Compiler&theme=tokyonight&hide_border=true" alt="Brainfuck interpreter and RISC-V compiler"></a>
-</p>
+<code><img height="20" alt="Go" src="https://raw.githubusercontent.com/github/explore/main/topics/go/go.png"></code>
+<code><img height="20" alt="Java" src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png"></code>
+<code><img height="20" alt="Spring Boot" src="https://raw.githubusercontent.com/github/explore/main/topics/spring-boot/spring-boot.png"></code>
+<code><img height="20" alt="C++" src="https://raw.githubusercontent.com/github/explore/main/topics/cpp/cpp.png"></code>
+<code><img height="20" alt="C" src="https://raw.githubusercontent.com/github/explore/main/topics/c/c.png"></code>
+<code><img height="20" alt="Rust" src="https://raw.githubusercontent.com/github/explore/main/topics/rust/rust.png"></code>
+<code><img height="20" alt="PostgreSQL" src="https://raw.githubusercontent.com/github/explore/main/topics/postgresql/postgresql.png"></code>
+<code><img height="20" alt="Redis" src="https://raw.githubusercontent.com/github/explore/main/topics/redis/redis.png"></code>
+<code><img height="20" alt="Docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png"></code>
+<code><img height="20" alt="Linux" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png"></code>
+<code><img height="20" alt="React" src="https://raw.githubusercontent.com/github/explore/main/topics/react/react.png"></code>
 
-### GitHub stats
 
-| <img src="https://github-stats-extended.vercel.app/api?username=fromearth03&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub stats"> | <img src="https://github-stats-extended.vercel.app/api/top-langs?username=fromearth03&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"> |
+| <img align="center" src="https://github-stats-extended.vercel.app/api?username=fromearth03&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub stats" /> | <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=fromearth03&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="Top languages" /> |
 | ------------- | ------------- |
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fromearth03&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
+#### Top Repositories
+
+<a href="https://github.com/fromearth03/wanderer">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=wanderer&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="wanderer" />
+</a>
+<a href="https://github.com/fromearth03/StellarTrace">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=StellarTrace&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="StellarTrace" />
+</a>
+<a href="https://github.com/fromearth03/RideFlow">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=RideFlow&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="RideFlow" />
+</a>
+<a href="https://github.com/fromearth03/Brain-F-Interpreter-and-RISC-V-Compiler">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=Brain-F-Interpreter-and-RISC-V-Compiler&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="Brain-F-Interpreter-and-RISC-V-Compiler" />
+</a>
