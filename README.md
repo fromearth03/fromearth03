@@ -4,13 +4,13 @@ Backend developer from Islamabad, Pakistan. Third-year Software Engineering stud
 
 **About me**
 
-- 💼 Backend Developer at c2o, working on dispatch and outsourcing systems
+- Backend Developer at c2o, working on dispatch and outsourcing systems
 
-- 🛠️ I write services in Go and Spring Boot on PostgreSQL, with Redis and NATS
+- I write services in Go and Spring Boot on PostgreSQL, with Redis and NATS
 
-- 🔭 I like systems work: a C++ search engine, a Brainfuck to RISC-V compiler, a Rust event log
+- I like systems work: a C++ search engine, a Brainfuck to RISC-V compiler, a Rust event log
 
-- 🚀 NASA Space Apps 2025 and 2026. The 2026 entry is [Wanderer](https://wanderer.stellar-trace.tech)
+- NASA Space Apps 2025 and 2026. The 2026 entry is [Wanderer](https://wanderer.stellar-trace.tech)
 
 <code><img height="20" alt="Go" src="https://raw.githubusercontent.com/github/explore/main/topics/go/go.png"></code>
 <code><img height="20" alt="Java" src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png"></code>
