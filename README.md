@@ -1,29 +1,40 @@
-## Ali Akbar
+<h1 align="center">Hi, I'm Ali Akbar</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Backend%20developer%20at%20c2o;Software%20Engineering%20student%20at%20NUST;Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20C%2B%2B;NASA%20Space%20Apps%202026%20participant&font=Fira%20Code&center=true&width=480&height=45&color=7aa2f7&vCenter=true&pause=1000&size=22" alt="Backend developer at c2o, Software Engineering student at NUST">
+</p>
 
-Backend developer at c2o and third-year Software Engineering student at NUST, Islamabad.
+<p align="center">
+  <a href="https://aliakbar.systems"><img src="https://img.shields.io/badge/Website-aliakbar.systems-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/ali-akbar-se"><img src="https://img.shields.io/badge/LinkedIn-ali--akbar--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ali.akbar.dev03@gmail.com"><img src="https://img.shields.io/badge/Email-ali.akbar.dev03-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-At work I write backend services for dispatch and outsourcing systems in Go and Java (Spring Boot), on PostgreSQL, with NATS and Redis for messaging and caching, and Stripe for payments. Outside work I like systems code: search engines, interpreters and compilers, and firmware for small boards.
+### About me
 
-### Projects
+- I build backend services in Go and Spring Boot on PostgreSQL, with Redis, NATS and Stripe
+- I like systems work: a C++ search engine, a Brainfuck to RISC-V compiler, a Rust event log
+- Took part in NASA Space Apps 2025 and 2026. The 2026 entry is [Wanderer](https://wanderer.stellar-trace.tech)
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Wanderer](https://github.com/fromearth03/wanderer) | NASA Space Apps 2026 entry. Pulls SPHEREx images from NASA/IPAC IRSA, lines them up over time and lets you blink and diff them to spot asteroids, comets and fast-moving stars. [Live](https://wanderer.stellar-trace.tech) | Go, Python, React, Docker |
-| [StellarTrace](https://github.com/fromearth03/StellarTrace) | Search engine over arXiv paper metadata. Indexing, search and ranking in C++, with a [React frontend](https://github.com/fromearth03/StellarTrace-Front-end). [Live](https://stellar-trace.tech) | C++, React |
-| [RideFlow](https://github.com/fromearth03/RideFlow) | Ride management API with JWT login and separate roles for admins, dispatchers, drivers and customers. Ride events go to a hash-linked log written in [Rust](https://github.com/fromearth03/RideFlow-BlockChain). [Frontend](https://github.com/fromearth03/RideFlow-FrontEnd) | Spring Boot, PostgreSQL, React, Rust |
-| [Nobel](https://github.com/fromearth03/Nobel) | Finance tracker backend, with a [React frontend](https://github.com/fromearth03/Nobel-Front-End) | Spring Boot, React, TypeScript |
-| [Brainfuck interpreter and RISC-V compiler](https://github.com/fromearth03/Brain-F-Interpreter-and-RISC-V-Compiler) | Runs Brainfuck programs directly, or compiles them to RISC-V assembly | C++ |
-| [Console chat](https://github.com/fromearth03/Console_Chat_Application) | Multi-client chat server and client with public and @private messages | C++, Boost.Asio |
-| [QR Scanner Pro](https://github.com/fromearth03/QR-Scanner-Pro) | Offline desktop QR scanner for webcam and image files | Java, JavaFX, ZXing |
-| [Wardrobe Manager](https://github.com/fromearth03/Wardrobe-Manager) | Desktop wardrobe organizer with event planning and weather-aware outfit suggestions | Java Swing |
-| [FutureLens](https://github.com/fromearth03/Future-Lens) | First-semester forecasting app for stocks, crypto, interest rates, energy use and population | C++, WinForms |
+### Tech I use
 
-Embedded work that is not public yet: CubeSat on-board computer firmware on a SAM V71 (Cortex-M7), bare-metal and on Zephyr RTOS, with CRC-16 checked telemetry and command packets.
+<p>
+  <img src="https://skillicons.dev/icons?i=go,java,spring,cpp,c,rust,py,ts,react,postgres,redis,docker,linux,git&perline=14" alt="Go, Java, Spring, C++, C, Rust, Python, TypeScript, React, PostgreSQL, Redis, Docker, Linux, Git">
+</p>
 
-### Tools I use most
+### Featured projects
 
-Go, Java, Spring Boot, C, C++, PostgreSQL, Redis, NATS, Docker, Linux, React, ESP-IDF, Zephyr
+<p>
+  <a href="https://github.com/fromearth03/wanderer"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=wanderer&theme=tokyonight&hide_border=true" alt="Wanderer"></a>
+  <a href="https://github.com/fromearth03/StellarTrace"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=StellarTrace&theme=tokyonight&hide_border=true" alt="StellarTrace"></a>
+  <a href="https://github.com/fromearth03/RideFlow"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=RideFlow&theme=tokyonight&hide_border=true" alt="RideFlow"></a>
+  <a href="https://github.com/fromearth03/Brain-F-Interpreter-and-RISC-V-Compiler"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=fromearth03&repo=Brain-F-Interpreter-and-RISC-V-Compiler&theme=tokyonight&hide_border=true" alt="Brainfuck interpreter and RISC-V compiler"></a>
+</p>
 
-### Contact
+### GitHub stats
 
-[aliakbar.systems](https://aliakbar.systems) · [LinkedIn](https://www.linkedin.com/in/ali-akbar-se) · ali.akbar.dev03@gmail.com
+| <img src="https://github-stats-extended.vercel.app/api?username=fromearth03&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub stats"> | <img src="https://github-stats-extended.vercel.app/api/top-langs?username=fromearth03&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"> |
+| ------------- | ------------- |
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fromearth03&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
