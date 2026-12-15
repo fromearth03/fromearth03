@@ -1,0 +1,200 @@
+{
+  "login": "fromearth03",
+  "name": "Ali Akbar",
+  "headerWord": "ALIAKBAR",
+  "role": "Polyglot Software Engineer",
+  "subtitle": "Software Engineering student at NUST",
+  "location": "Islamabad, Pakistan",
+  "photo": {
+    "file": "assets/photo.png",
+    "crop": {
+      "left": 330,
+      "top": 190,
+      "width": 510,
+      "height": 510
+    },
+    "grid": 90,
+    "levels": 15,
+    "pitch": 4,
+    "median": 7,
+    "blur": 1.0
+  },
+  "about": {
+    "command": "git log --graph --oneline",
+    "commits": [
+      {
+        "message": "CTO at Khadim Soft: technical direction and architecture",
+        "date": "Dec 2026",
+        "ref": "HEAD -> main"
+      },
+      {
+        "message": "Merge open-source: two Taskdesk relay fixes merged upstream",
+        "date": "Dec 2026",
+        "branch": [
+          "Fix a killed process being reported as a successful exit",
+          "Fix a race in the relay that dropped the last error output"
+        ]
+      },
+      {
+        "message": "Build SgrA* (GuardPolicy), a supply chain security agent",
+        "date": "Dec 2026"
+      },
+      {
+        "message": "Ship Wanderer for the NASA Space Apps Challenge 2026"
+      },
+      {
+        "message": "NustVerse: API, workers and infrastructure on Azure Kubernetes"
+      },
+      {
+        "message": "Join c2o as backend developer: unreleased product (under NDA)",
+        "date": "May 2026"
+      },
+      {
+        "message": "BS Software Engineering at NUST SEECS, class of 2028"
+      }
+    ]
+  },
+  "stack": [
+    {
+      "name": "Go",
+      "icon": "siGo"
+    },
+    {
+      "name": "Java",
+      "icon": "siOpenjdk"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "siSpringboot"
+    },
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "Rust",
+      "icon": "siRust"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Redis",
+      "icon": "siRedis"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "siKubernetes"
+    },
+    {
+      "name": "Azure",
+      "icon": "line:cloud"
+    },
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    },
+    {
+      "name": "GH Actions",
+      "icon": "siGithubactions"
+    }
+  ],
+  "projects": [
+    {
+      "name": "NustVerse",
+      "repo": "Hanzila-Nawazz/NustVerse",
+      "url": "https://github.com/Hanzila-Nawazz/NustVerse",
+      "description": "Course archive for NUST students: 3,507 courses across 27 schools. Every upload is virus scanned, checked and approved by a person. Runs on Azure Kubernetes Service. I worked on the API, background workers and infrastructure.",
+      "tags": [
+        "Azure",
+        "Kubernetes",
+        "Docker",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "SgrA* (GuardPolicy)",
+      "repo": "fromearth03/guardpolicy",
+      "url": "https://github.com/fromearth03/guardpolicy",
+      "description": "Software supply chain security agent. Finds packages with known security holes, updates them, tests the result and puts the safe version live. Took a live demo shop from 6 known advisories to 0.",
+      "tags": [
+        "Java 21",
+        "ANTLR 4",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Taskdesk (open source)",
+      "repo": "taskdeskdev/taskdesk",
+      "url": "https://github.com/taskdeskdev/taskdesk/pull/2349",
+      "language": "Go",
+      "description": "Found, reported and fixed two bugs in the session relay: a race that dropped a process's last error output, and a killed process that looked like a successful exit. Both merged.",
+      "tags": [
+        "Go",
+        "Node.js",
+        "TypeScript",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Wanderer",
+      "repo": "fromearth03/wanderer",
+      "url": "https://github.com/fromearth03/wanderer",
+      "description": "NASA Space Apps Challenge 2026 entry. Pulls real SPHEREx images from NASA/IPAC IRSA, aligns them over time and lets you blink and diff them to spot asteroids, comets and fast-moving stars.",
+      "tags": [
+        "Go",
+        "Python",
+        "React",
+        "Docker"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "icon": "siGithub",
+      "url": "https://github.com/fromearth03"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "line:linkedin",
+      "url": "https://www.linkedin.com/in/ali-akbar-se/"
+    },
+    {
+      "name": "Email",
+      "icon": "line:mail",
+      "url": "mailto:ali.akbar.dev03@gmail.com"
+    },
+    {
+      "name": "Website",
+      "icon": "line:globe",
+      "url": "https://aliakbar.systems/"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  }
+}
