@@ -120,7 +120,7 @@ async function headerCard(theme) {
   const PUSH_START = 5.6;
   const PUSH_DUR = 4.0;
   const REACH = N * (12 / 100); // about 12 squares on the site's 100-wide grid, scaled to this grid
-  const MAX_PUSH = 3.2; // squares
+  const MAX_PUSH = 1.1; // squares: small, so the face ripples but never opens a hole
   const pathAt = (u) => ({ x: -0.1 * N + 1.2 * N * u, y: N * (0.5 + 0.13 * Math.sin(u * Math.PI * 2 + 0.6)) });
   const samples = Array.from({ length: 301 }, (_, i) => ({ u: i / 300, ...pathAt(i / 300) }));
 
@@ -146,7 +146,9 @@ async function headerCard(theme) {
     let extra = "";
     if (best < reach) {
       const k = (1 - best / reach) ** 2;
-      const a = Math.atan2(row - near.y, c - near.x) + wobble * (1 - k);
+      // Nudge along the cursor's own direction (a ripple), so squares never split apart and open a gap.
+      const ahead = pathAt(Math.min(1, near.u + 0.01));
+      const a = Math.atan2(ahead.y - near.y, ahead.x - near.x) + wobble * 0.5;
       const dist = Math.min(MAX_PUSH, (MAX_PUSH * k) / weight) * fp;
       const at = PUSH_START + near.u * PUSH_DUR - 0.25 + fr() * 0.2;
       extra = ` style="--dx:${Math.round(Math.cos(a) * dist * 10) / 10}px;--dy:${Math.round(Math.sin(a) * dist * 10) / 10}px;--b:${at.toFixed(2)}s"`;
